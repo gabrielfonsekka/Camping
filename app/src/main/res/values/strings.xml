@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Camping</string>
+    <string name="tagline">Juego de cartas para 2 jugadores</string>
+    <string name="mode_vs_bot">Vs Bot</string>
+    <string name="mode_pass_play">2 Jugadores</string>
+    <string name="btn_play">¡A acampar!</string>
+    <string name="btn_restart">Reiniciar</string>
+    <string name="btn_rules">Reglas</string>
+    <string name="btn_log">Registro</string>
+    <string name="btn_close">Cerrar</string>
+    <string name="btn_new_match">Nueva partida</string>
+    <string name="btn_ready">¡Estoy listo!</string>
+    <string name="btn_pass_turn">Pasar turno</string>
+    <string name="btn_draw_card">Robar carta</string>
+    <string name="btn_play_on_me">Usar en mi mesa</string>
+    <string name="btn_play_on_rival">Atacar al rival</string>
+    <string name="btn_discard">Descartar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_take_hit">Recibir ataque</string>
+    <string name="btn_block_attack">¡Bloquear!</string>
+    <string name="deck_label">MAZO</string>
+    <string name="discard_label">DESCARTE</string>
+    <string name="gear_carpa">Carpa</string>
+    <string name="gear_mochila">Mochila</string>
+    <string name="gear_bocadillos">Bocadillos</string>
+    <string name="gear_fogata">Fogata</string>
+    <string name="player_1_default">Campista 1</string>
+    <string name="player_2_bot">Bot Oso</string>
+    <string name="player_2_human">Campista 2</string>
+    <string name="victory_title">¡Campamento completo!</string>
+    <string name="hand_empty">Sin cartas en mano</string>
+</resources>

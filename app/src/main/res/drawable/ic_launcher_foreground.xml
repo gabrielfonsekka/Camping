@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cream badge inner tent base -->
+    <path
+        android:fillColor="#FBF3DC"
+        android:pathData="M26,71 L54,28 L82,71 Z"
+        android:strokeColor="#222530"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- Tent warm amber roof flap left -->
+    <path
+        android:fillColor="#E9C46A"
+        android:pathData="M54,28 L26,71 L43,71 Z"
+        android:strokeColor="#222530"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+    <!-- Tent crimson roof flap right -->
+    <path
+        android:fillColor="#9B2226"
+        android:pathData="M54,28 L65,71 L82,71 Z"
+        android:strokeColor="#222530"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+    <!-- Dark doorway -->
+    <path
+        android:fillColor="#222530"
+        android:pathData="M54,48 L44,71 L64,71 Z" />
+    <!-- Tiny campfire flame inside/front of tent -->
+    <path
+        android:fillColor="#F26B2E"
+        android:pathData="M54,53 C57,57 59,60 58,64 C57.3,67 55.8,68 54,68 C52.2,68 50.7,67 50,64 C49,60 51,57 54,53 Z" />
+    <path
+        android:fillColor="#F7DC6F"
+        android:pathData="M54,59 C55.5,61 56.5,62.5 56,65 C55.6,66.4 54.9,67 54,67 C53.1,67 52.4,66.4 52,65 C51.5,62.5 52.5,61 54,59 Z" />
+    <!-- Ground line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M22,71 L86,71"
+        android:strokeColor="#FBF3DC"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <!-- Two crossed poles at peak -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,23 L54,29 L58,23"
+        android:strokeColor="#FBF3DC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- Stars / sparks -->
+    <path
+        android:fillColor="#F2D014"
+        android:pathData="M34,36 L35.5,39.5 L39,41 L35.5,42.5 L34,46 L32.5,42.5 L29,41 L32.5,39.5 Z" />
+    <path
+        android:fillColor="#F2D014"
+        android:pathData="M75,33 L76,35.5 L78.5,36.5 L76,37.5 L75,40 L74,37.5 L71.5,36.5 L74,35.5 Z" />
+</vector>
